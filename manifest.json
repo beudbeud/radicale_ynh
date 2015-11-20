@@ -27,8 +27,8 @@
                     "en": "Choose a path for Radicale",
                     "fr": "Choisissez un chemin pour Radicale"
                 },
-                "example": "/sync",
-                "default": "/sync"
+                "example": "/sync/",
+                "default": "/sync/"
             }
         ]
     }
